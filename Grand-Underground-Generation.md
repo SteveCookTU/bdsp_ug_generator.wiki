@@ -53,7 +53,7 @@ A list is then created containing all the TypeAndSize entries in MonsDataIndexs 
 An existing size list is then created. It contains one instance of each size present in the previous list. A random size is chosen from this list. It is then pushed into the slots list with a calculated value of `10^(size) + type`.
 
 ## Step 2 - Pokemon Generation
-For every slot generated, it pulls a list from the MonsDataIndexs that share the same value as the slot. This is where the bug mentioned earlier comes in. Certain types can mismatch with different sizes causing a Pokemon of a different type to be selected.
+For every slot generated, it pulls a list from the MonsDataIndexs that share the same value as the slot. This is where the bug mentioned earlier comes in. Certain types can mismatch with different sizes causing a Pokemon of a different type to be selected. **Because of this bug, statues do not work as intended. Each type has a "paired" type and size that is also reachable because of this math.**
 
 A filtered list is created from the Regular Pokemon list and the previous list. If the either of the Pokemon's types and the size matches, it is added to the filtered list.
 
