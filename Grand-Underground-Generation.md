@@ -31,7 +31,7 @@ A table of available egg moves keyed by species number.
 A table of egg moves to exclude keyed by species number.
 
 ### Rare Try Count
-This is the amount of pid rerolls for shiny Pokemon. If Diglett bonus is active, there are two roll otherwise one.
+This is the amount of pid rerolls for shiny Pokemon. If Diglett bonus is active, there are two rolls otherwise one.
 
 ### Secret Base Tiles
 This is the amount of tiles covered in the secret base. It is recommended to keep this 0 in-game as the behavior of statues is bugged and does not correctly increase rates based on statues.
